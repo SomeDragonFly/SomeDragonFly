@@ -25,6 +25,7 @@ I am a student at **Sirindhorn International Institute of Technology (SIIT), Tha
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 **Hardware**
 
@@ -35,3 +36,5 @@ I am a student at **Sirindhorn International Institute of Technology (SIIT), Tha
 
 ![Adobe Creative Cloud](https://img.shields.io/badge/Creative_Cloud-DA1F26?style=flat-square)
 ![Adobe Lightroom](https://img.shields.io/badge/Lightroom-001E36?style=flat-square)
+![GIMP](https://img.shields.io/badge/GIMP-5C5543?style=flat-square&logo=gimp&logoColor=white)
+![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-233A51?style=flat-square&logo=davinciresolve&logoColor=white)
